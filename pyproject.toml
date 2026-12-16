@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gatepost"
+version = "0.1.0"
+description = "Gatepost (working name, unchecked): an original, clean-room security scanner for code, secrets, AI-agent configuration, and infrastructure config."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Brendan McKenney" }]
+keywords = ["security", "sast", "secrets", "scanner", "mcp", "appsec"]
+dependencies = []
+
+[project.scripts]
+gatepost = "gatepost.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

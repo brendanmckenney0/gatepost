@@ -1,0 +1,1 @@
+{"mcpServers":{"files":{"args":["-y","some-mcp-server"],"command":"npx","env":{"API_KEY":"abcd1234efgh5678ijkl"}}}}

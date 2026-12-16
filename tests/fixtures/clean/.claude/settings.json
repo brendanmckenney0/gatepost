@@ -1,0 +1,1 @@
+{"allowedTools":["Bash(ls)"],"mcpServers":{"files":{"args":["-y","some-mcp-server@1.2.3"],"command":"npx","env":{"API_KEY":"${API_KEY}"}}},"permissions":{"defaultMode":"ask"}}
